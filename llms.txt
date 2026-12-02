@@ -22,7 +22,7 @@
 - How to start: sign the dispatch agreement online at https://dispatch.texassolutions.co/sign-contract/ (e-signature, signed PDF downloads instantly). Required documents: MC authority letter, certificate of insurance (COI) and W-9. Optional: notice of assignment if you factor, CDL, voided check
 - MC lease (lease-on) for owner-operators without their own authority: 18-20% of gross with dispatch included (https://dispatch.texassolutions.co/services/mc-lease/)
 - Starting a new MC authority: step-by-step guide at https://dispatch.texassolutions.co/new-mc/
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Free trucking calculators
 - [Tools hub](https://dispatch.texassolutions.co/calculators/): all calculators in one place
@@ -168,7 +168,7 @@
 - [Truck dispatch services by state (all 50)](https://dispatch.texassolutions.co/dispatch/states/)
 
 ## Diesel prices
-- AAA daily state averages as of 2026-11-30; EIA U.S. weekly average $5.695/gal (week of 2026-11-23): Texas $5.052, California $7.566, Florida $5.453, Georgia $5.111, Illinois $5.739, New York $6.117, Ohio $5.546, Pennsylvania $6.218, Oklahoma $4.997, Tennessee $5.374
+- AAA daily state averages as of 2026-12-01; EIA U.S. weekly average $5.474/gal (week of 2026-11-30): Texas $5.040, California $7.542, Florida $5.442, Georgia $5.126, Illinois $5.711, New York $6.106, Ohio $5.508, Pennsylvania $6.191, Oklahoma $4.966, Tennessee $5.362
 - Daily prices for all 50 states and DC: https://dispatch.texassolutions.co/calculators/truck-fuel-cost-calculator/#diesel-prices; one page per state at https://dispatch.texassolutions.co/diesel-prices/texas/ (replace texas with the state name)
 
 ## Company

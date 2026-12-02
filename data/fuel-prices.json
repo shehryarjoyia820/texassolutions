@@ -3,81 +3,81 @@
   "diesel": {
    "regions": {
     "CA": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "California",
-     "observed": "2026-11-23",
-     "prev": 7.733,
-     "price": 7.436
+     "observed": "2026-11-30",
+     "prev": 7.436,
+     "price": 7.184
     },
     "P1": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "East Coast",
-     "observed": "2026-11-23",
-     "prev": 5.782,
-     "price": 5.619
+     "observed": "2026-11-30",
+     "prev": 5.619,
+     "price": 5.449
     },
     "P1A": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "New England",
-     "observed": "2026-11-23",
-     "prev": 6.225,
-     "price": 6.064
+     "observed": "2026-11-30",
+     "prev": 6.064,
+     "price": 5.868
     },
     "P1B": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Central Atlantic",
-     "observed": "2026-11-23",
-     "prev": 6.309,
-     "price": 6.146
+     "observed": "2026-11-30",
+     "prev": 6.146,
+     "price": 5.945
     },
     "P1C": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Lower Atlantic",
-     "observed": "2026-11-23",
-     "prev": 5.541,
-     "price": 5.378
+     "observed": "2026-11-30",
+     "prev": 5.378,
+     "price": 5.223
     },
     "P2": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Midwest",
-     "observed": "2026-11-23",
-     "prev": 5.967,
-     "price": 5.671
+     "observed": "2026-11-30",
+     "prev": 5.671,
+     "price": 5.388
     },
     "P3": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Gulf Coast",
-     "observed": "2026-11-23",
-     "prev": 5.547,
-     "price": 5.294
+     "observed": "2026-11-30",
+     "prev": 5.294,
+     "price": 5.104
     },
     "P4": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Rocky Mountain",
-     "observed": "2026-11-23",
-     "prev": 6.011,
-     "price": 5.772
+     "observed": "2026-11-30",
+     "prev": 5.772,
+     "price": 5.528
     },
     "P5": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "West Coast",
-     "observed": "2026-11-23",
-     "prev": 6.948,
-     "price": 6.709
+     "observed": "2026-11-30",
+     "prev": 6.709,
+     "price": 6.501
     },
     "P5X": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "West Coast (excl. California)",
-     "observed": "2026-11-23",
-     "prev": 6.269,
-     "price": 6.079
+     "observed": "2026-11-30",
+     "prev": 6.079,
+     "price": 5.91
     },
     "US": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "U.S. average",
-     "observed": "2026-11-23",
-     "prev": 5.937,
-     "price": 5.695
+     "observed": "2026-11-30",
+     "prev": 5.695,
+     "price": 5.474
     }
    },
    "sources": {
@@ -94,340 +94,340 @@
    },
    "states": {
     "AK": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.853
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.842
     },
     "AL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.333
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.335
     },
     "AR": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.192
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.176
     },
     "AZ": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.829
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.827
     },
     "CA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 7.566
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 7.542
     },
     "CO": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.364
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.343
     },
     "CT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.996
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.986
     },
     "DC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.253
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.229
     },
     "DE": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.781
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.676
     },
     "FL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.453
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.442
     },
     "GA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.111
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.126
     },
     "HI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 7.221
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 7.212
     },
     "IA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.223
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.196
     },
     "ID": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.702
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.672
     },
     "IL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.739
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.711
     },
     "IN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.883
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.86
     },
     "KS": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.179
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.153
     },
     "KY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.446
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.412
     },
     "LA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.161
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.152
     },
     "MA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.875
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.859
     },
     "MD": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.788
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.724
     },
     "ME": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.89
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.887
     },
     "MI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.802
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.761
     },
     "MN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.382
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.359
     },
     "MO": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.286
-    },
-    "MS": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.236
-    },
-    "MT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.516
-    },
-    "NC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.054
-    },
-    "ND": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.372
-    },
-    "NE": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
      "price": 5.245
     },
+    "MS": {
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.221
+    },
+    "MT": {
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.486
+    },
+    "NC": {
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.059
+    },
+    "ND": {
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.327
+    },
+    "NE": {
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.228
+    },
     "NH": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.85
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.835
     },
     "NJ": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.806
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.772
     },
     "NM": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.325
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.306
     },
     "NV": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.364
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.376
     },
     "NY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.117
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.106
     },
     "OH": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.546
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.508
     },
     "OK": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.997
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 4.966
     },
     "OR": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.193
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.155
     },
     "PA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.218
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.191
     },
     "RI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.737
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.706
     },
     "SC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.143
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.129
     },
     "SD": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.122
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.118
     },
     "TN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.374
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.362
     },
     "TX": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.052
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.04
     },
     "UT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.692
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.674
     },
     "VA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.78
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.759
     },
     "VT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.847
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.834
     },
     "WA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 6.66
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 6.65
     },
     "WI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.446
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.412
     },
     "WV": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.885
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.877
     },
     "WY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.663
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.648
     }
    }
   },
   "gasoline": {
    "regions": {
     "CA": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "California",
-     "observed": "2026-11-23",
-     "prev": 5.387,
-     "price": 5.274
+     "observed": "2026-11-30",
+     "prev": 5.274,
+     "price": 5.187
     },
     "P1": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "East Coast",
-     "observed": "2026-11-23",
-     "prev": 3.707,
-     "price": 3.582
+     "observed": "2026-11-30",
+     "prev": 3.582,
+     "price": 3.449
     },
     "P1A": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "New England",
-     "observed": "2026-11-23",
-     "prev": 3.908,
-     "price": 3.778
+     "observed": "2026-11-30",
+     "prev": 3.778,
+     "price": 3.633
     },
     "P1B": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Central Atlantic",
-     "observed": "2026-11-23",
-     "prev": 4.064,
-     "price": 3.95
+     "observed": "2026-11-30",
+     "prev": 3.95,
+     "price": 3.814
     },
     "P1C": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Lower Atlantic",
-     "observed": "2026-11-23",
-     "prev": 3.436,
-     "price": 3.305
+     "observed": "2026-11-30",
+     "prev": 3.305,
+     "price": 3.177
     },
     "P2": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Midwest",
-     "observed": "2026-11-23",
-     "prev": 3.604,
-     "price": 3.38
+     "observed": "2026-11-30",
+     "prev": 3.38,
+     "price": 3.187
     },
     "P3": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Gulf Coast",
-     "observed": "2026-11-23",
-     "prev": 3.293,
-     "price": 3.125
+     "observed": "2026-11-30",
+     "prev": 3.125,
+     "price": 3.065
     },
     "P4": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "Rocky Mountain",
-     "observed": "2026-11-23",
-     "prev": 3.696,
-     "price": 3.502
+     "observed": "2026-11-30",
+     "prev": 3.502,
+     "price": 3.362
     },
     "P5": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "West Coast",
-     "observed": "2026-11-23",
-     "prev": 4.933,
-     "price": 4.805
+     "observed": "2026-11-30",
+     "prev": 4.805,
+     "price": 4.693
     },
     "P5X": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "West Coast (excl. California)",
-     "observed": "2026-11-23",
-     "prev": 4.405,
-     "price": 4.272
+     "observed": "2026-11-30",
+     "prev": 4.272,
+     "price": 4.131
     },
     "US": {
-     "fetched": "2026-11-24T21:08:19Z",
+     "fetched": "2026-12-02T08:55:46Z",
      "name": "U.S. average",
-     "observed": "2026-11-23",
-     "prev": 3.805,
-     "price": 3.642
+     "observed": "2026-11-30",
+     "prev": 3.642,
+     "price": 3.505
     }
    },
    "sources": {
@@ -444,259 +444,259 @@
    },
    "states": {
     "AK": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.13
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 4.111
     },
     "AL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.187
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.18
     },
     "AR": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.11
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.093
     },
     "AZ": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.746
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.759
     },
     "CA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.365
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.341
     },
     "CO": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.222
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.194
     },
     "CT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.801
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.783
     },
     "DC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.02
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.983
     },
     "DE": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.509
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.446
     },
     "FL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.327
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.305
     },
     "GA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.019
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.015
     },
     "HI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 5.566
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 5.572
     },
     "IA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.185
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.148
     },
     "ID": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.684
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.653
     },
     "IL": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.669
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.672
     },
     "IN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 2.796
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 2.766
     },
     "KS": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.255
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.238
     },
     "KY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
      "price": 3.151
     },
     "LA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.14
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.13
     },
     "MA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.693
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.672
     },
     "MD": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.538
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.494
     },
     "ME": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.742
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.721
     },
     "MI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.587
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.534
     },
     "MN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.272
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.243
     },
     "MO": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.151
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.138
     },
     "MS": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.262
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.252
     },
     "MT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.367
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.358
     },
     "NC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 2.888
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 2.886
     },
     "ND": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.297
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.27
     },
     "NE": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.39
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.376
     },
     "NH": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.717
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.698
     },
     "NJ": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.713
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.692
     },
     "NM": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.302
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.32
     },
     "NV": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.598
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 4.573
     },
     "NY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.908
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.893
     },
     "OH": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 2.802
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 2.868
     },
     "OK": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 2.935
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 2.966
     },
     "OR": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.154
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 4.126
     },
     "PA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.954
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.927
     },
     "RI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.59
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.568
     },
     "SC": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.095
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.092
     },
     "SD": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.258
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.252
     },
     "TN": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.147
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.15
     },
     "TX": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.041
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.035
     },
     "UT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.625
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.627
     },
     "VA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.477
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.454
     },
     "VT": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.811
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.802
     },
     "WA": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 4.52
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 4.482
     },
     "WI": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.203
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.181
     },
     "WV": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.546
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.526
     },
     "WY": {
-     "fetched": "2026-12-01T00:02:19Z",
-     "observed": "2026-11-30",
-     "price": 3.575
+     "fetched": "2026-12-02T08:55:46Z",
+     "observed": "2026-12-01",
+     "price": 3.565
     }
    }
   }
