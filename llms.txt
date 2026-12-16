@@ -168,7 +168,7 @@
 - [Truck dispatch services by state (all 50)](https://dispatch.texassolutions.co/dispatch/states/)
 
 ## Diesel prices
-- AAA daily state averages as of 2026-12-15; EIA U.S. weekly average $5.015/gal (week of 2026-12-14): Texas $4.655, California $7.038, Florida $5.157, Georgia $4.810, Illinois $5.242, New York $5.887, Ohio $5.044, Pennsylvania $5.918, Oklahoma $4.333, Tennessee $4.979
+- AAA daily state averages as of 2026-12-16; EIA U.S. weekly average $5.015/gal (week of 2026-12-14): Texas $4.629, California $6.995, Florida $5.139, Georgia $4.795, Illinois $5.210, New York $5.864, Ohio $5.007, Pennsylvania $5.886, Oklahoma $4.295, Tennessee $4.939
 - Daily prices for all 50 states and DC: https://dispatch.texassolutions.co/calculators/truck-fuel-cost-calculator/#diesel-prices; one page per state at https://dispatch.texassolutions.co/diesel-prices/texas/ (replace texas with the state name)
 
 ## Company
