@@ -3,81 +3,81 @@
   "diesel": {
    "regions": {
     "CA": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "California",
-     "observed": "2026-12-07",
-     "prev": 7.184,
-     "price": 6.942
+     "observed": "2026-12-14",
+     "prev": 6.942,
+     "price": 6.522
     },
     "P1": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "East Coast",
-     "observed": "2026-12-07",
-     "prev": 5.449,
-     "price": 5.327
+     "observed": "2026-12-14",
+     "prev": 5.327,
+     "price": 5.155
     },
     "P1A": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "New England",
-     "observed": "2026-12-07",
-     "prev": 5.868,
-     "price": 5.774
+     "observed": "2026-12-14",
+     "prev": 5.774,
+     "price": 5.636
     },
     "P1B": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Central Atlantic",
-     "observed": "2026-12-07",
-     "prev": 5.945,
-     "price": 5.831
+     "observed": "2026-12-14",
+     "prev": 5.831,
+     "price": 5.675
     },
     "P1C": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Lower Atlantic",
-     "observed": "2026-12-07",
-     "prev": 5.223,
-     "price": 5.094
+     "observed": "2026-12-14",
+     "prev": 5.094,
+     "price": 4.913
     },
     "P2": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Midwest",
-     "observed": "2026-12-07",
-     "prev": 5.388,
-     "price": 5.161
+     "observed": "2026-12-14",
+     "prev": 5.161,
+     "price": 4.828
     },
     "P3": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Gulf Coast",
-     "observed": "2026-12-07",
-     "prev": 5.104,
-     "price": 4.943
+     "observed": "2026-12-14",
+     "prev": 4.943,
+     "price": 4.713
     },
     "P4": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Rocky Mountain",
-     "observed": "2026-12-07",
-     "prev": 5.528,
-     "price": 5.247
+     "observed": "2026-12-14",
+     "prev": 5.247,
+     "price": 4.892
     },
     "P5": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "West Coast",
-     "observed": "2026-12-07",
-     "prev": 6.501,
-     "price": 6.258
+     "observed": "2026-12-14",
+     "prev": 6.258,
+     "price": 5.894
     },
     "P5X": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "West Coast (excl. California)",
-     "observed": "2026-12-07",
-     "prev": 5.91,
-     "price": 5.666
+     "observed": "2026-12-14",
+     "prev": 5.666,
+     "price": 5.35
     },
     "US": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "U.S. average",
-     "observed": "2026-12-07",
-     "prev": 5.474,
-     "price": 5.286
+     "observed": "2026-12-14",
+     "prev": 5.286,
+     "price": 5.015
     }
    },
    "sources": {
@@ -353,81 +353,81 @@
   "gasoline": {
    "regions": {
     "CA": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "California",
-     "observed": "2026-12-07",
-     "prev": 5.187,
-     "price": 5.132
+     "observed": "2026-12-14",
+     "prev": 5.132,
+     "price": 5.051
     },
     "P1": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "East Coast",
-     "observed": "2026-12-07",
-     "prev": 3.449,
-     "price": 3.425
+     "observed": "2026-12-14",
+     "prev": 3.425,
+     "price": 3.346
     },
     "P1A": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "New England",
-     "observed": "2026-12-07",
-     "prev": 3.633,
-     "price": 3.511
+     "observed": "2026-12-14",
+     "prev": 3.511,
+     "price": 3.411
     },
     "P1B": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Central Atlantic",
-     "observed": "2026-12-07",
-     "prev": 3.814,
-     "price": 3.704
+     "observed": "2026-12-14",
+     "prev": 3.704,
+     "price": 3.603
     },
     "P1C": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Lower Atlantic",
-     "observed": "2026-12-07",
-     "prev": 3.177,
-     "price": 3.232
+     "observed": "2026-12-14",
+     "prev": 3.232,
+     "price": 3.172
     },
     "P2": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Midwest",
-     "observed": "2026-12-07",
-     "prev": 3.187,
-     "price": 3.166
+     "observed": "2026-12-14",
+     "prev": 3.166,
+     "price": 3.13
     },
     "P3": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Gulf Coast",
-     "observed": "2026-12-07",
-     "prev": 3.065,
-     "price": 3.003
+     "observed": "2026-12-14",
+     "prev": 3.003,
+     "price": 2.944
     },
     "P4": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "Rocky Mountain",
-     "observed": "2026-12-07",
-     "prev": 3.362,
-     "price": 3.26
+     "observed": "2026-12-14",
+     "prev": 3.26,
+     "price": 3.098
     },
     "P5": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "West Coast",
-     "observed": "2026-12-07",
-     "prev": 4.693,
-     "price": 4.614
+     "observed": "2026-12-14",
+     "prev": 4.614,
+     "price": 4.511
     },
     "P5X": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "West Coast (excl. California)",
-     "observed": "2026-12-07",
-     "prev": 4.131,
-     "price": 4.037
+     "observed": "2026-12-14",
+     "prev": 4.037,
+     "price": 3.916
     },
     "US": {
-     "fetched": "2026-12-08T22:20:43Z",
+     "fetched": "2026-12-16T05:00:11Z",
      "name": "U.S. average",
-     "observed": "2026-12-07",
-     "prev": 3.505,
-     "price": 3.464
+     "observed": "2026-12-14",
+     "prev": 3.464,
+     "price": 3.393
     }
    },
    "sources": {

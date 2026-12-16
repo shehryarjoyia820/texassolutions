@@ -22,7 +22,7 @@
 - How to start: sign the dispatch agreement online at https://dispatch.texassolutions.co/sign-contract/ (e-signature, signed PDF downloads instantly). Required documents: MC authority letter, certificate of insurance (COI) and W-9. Optional: notice of assignment if you factor, CDL, voided check
 - MC lease (lease-on) for owner-operators without their own authority: 18-20% of gross with dispatch included (https://dispatch.texassolutions.co/services/mc-lease/)
 - Starting a new MC authority: step-by-step guide at https://dispatch.texassolutions.co/new-mc/
-- Last updated: 2026-12-15
+- Last updated: 2026-12-16
 
 ## Frequently asked questions
 ### How much does a truck dispatcher cost?
@@ -10061,7 +10061,7 @@ Box truck dispatch costs a higher percentage than semi dispatch (5%) because eac
 
 You will need your own MC and DOT numbers, insurance and a W-9. Then [get a free estimate](/estimate.html?truck=box-truck), read about our [box truck dispatch service](/box-truck-dispatch.html), or message us on WhatsApp.
 
-## Diesel prices by state (AAA daily state averages, 2026-12-15; EIA U.S. weekly average $5.286/gal, week of 2026-12-07)
+## Diesel prices by state (AAA daily state averages, 2026-12-15; EIA U.S. weekly average $5.015/gal, week of 2026-12-14)
 - Alabama: $4.981/gal (AAA daily state average, December 15, 2026)
 - Alaska: $5.569/gal (AAA daily state average, December 15, 2026)
 - Arizona: $5.396/gal (AAA daily state average, December 15, 2026)
